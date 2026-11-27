@@ -1,0 +1,93 @@
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #eef3f9;
+    color: #25354a;
+    margin: 0;
+    padding: 40px 20px;
+    text-align: center;
+}
+
+h1 {
+    color: #174a80;
+    margin-bottom: 15px;
+}
+
+h2 {
+    color: #28649c;
+    margin-top: 25px;
+}
+
+p {
+    line-height: 1.6;
+}
+
+form {
+    background-color: white;
+    max-width: 450px;
+    margin: 25px auto;
+    padding: 25px;
+    border-radius: 10px;
+    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.08);
+    text-align: left;
+}
+
+label {
+    display: inline-block;
+    margin-bottom: 8px;
+    font-weight: bold;
+}
+
+input {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 15px;
+    border: 1px solid #b9c8d8;
+    border-radius: 5px;
+    font-size: 15px;
+}
+
+button {
+    background-color: #2465a0;
+    color: white;
+    border: none;
+    padding: 12px 22px;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 15px;
+    margin: 5px;
+}
+
+button:hover {
+    background-color: #174a80;
+}
+
+a {
+    color: #2465a0;
+}
+
+a:hover {
+    color: #123e6b;
+}
+
+.boton-ejercicio1 {
+    background-color: #b000b8;
+    color: white;
+}
+
+.boton-ejercicio1:hover {
+    background-color: #900096;
+}
+
+.boton-ejercicio2 {
+    background-color: #8ac926;
+    color: white;
+}
+
+.boton-ejercicio2:hover {
+    background-color: #6fa51e;
+}
